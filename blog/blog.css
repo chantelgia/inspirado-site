@@ -70,12 +70,30 @@
 
 .shot { margin: 40px 0; text-align: center; }
 .shot .phone { width: min(62vw, 270px); margin: 0 auto; }
+/* Founder photo placeholder (about page). Swap for a real <img> — see about.html. */
+.founder-portrait {
+  width: 150px; height: 150px; margin: 0 auto; border-radius: 50%;
+  background: var(--pink); color: var(--ink);
+  display: flex; align-items: center; justify-content: center;
+  font: 300 46px/1 'Jost', sans-serif; letter-spacing: .06em;
+}
 .shot figcaption { font-size: 14.5px; color: var(--ink-soft); margin: 18px auto 0; max-width: 420px; line-height: 1.5; }
 
 .template {
   background: var(--ink); color: var(--cream); border-radius: 18px; padding: 22px 24px; overflow-x: auto;
   font: 400 14.5px/1.7 ui-monospace, 'SF Mono', Menlo, monospace; white-space: pre;
 }
+
+/* Comparison table (e.g. "vs" pages) */
+.cmp-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 18px; }
+.cmp { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.45; min-width: 520px; }
+.cmp th, .cmp td { text-align: left; padding: 14px 16px; vertical-align: top; border-bottom: 1px solid var(--line); }
+.cmp thead th { font: 500 12px/1.3 'Inter', sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); background: var(--surface); }
+.cmp thead th:last-child { color: var(--rose); }
+.cmp tbody th { font-weight: 600; color: var(--ink); width: 30%; }
+.cmp tbody td { color: var(--ink-soft); }
+.cmp tbody td:last-child { color: var(--ink); }
+.cmp tbody tr:last-child th, .cmp tbody tr:last-child td { border-bottom: 0; }
 
 /* FAQ uses the landing page's .faq details styling. */
 .prose .faq-list { margin-top: 20px; }

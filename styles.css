@@ -105,6 +105,11 @@ footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 40px 0 60
 .footlinks { display: flex; gap: 24px; font-size: 14px; color: var(--ink-soft); }
 .footlinks a:hover { color: var(--ink); }
 .copyright { font-size: 13px; color: var(--ink-faint); }
+.social { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.footrow .social { flex-basis: 100%; justify-content: center; margin-top: 4px; }
+.social a { display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft); transition: transform .2s ease, color .2s, border-color .2s, background .2s; }
+.social a:hover { color: var(--ink); border-color: var(--ink-faint); background: #ECE8E1; transform: translateY(-2px); }
+.social svg { width: 18px; height: 18px; display: block; fill: currentColor; }
 
 /* Legal / content pages */
 .doc { max-width: 760px; margin: 0 auto; padding: 60px 24px 80px; }
