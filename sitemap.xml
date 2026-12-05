@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://inspirado.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://inspirado.app/blog/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://inspirado.app/blog/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://inspirado.app/blog/finish-the-diy-projects-you-save/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://inspirado.app/blog/pinterest-pins-to-projects/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://inspirado.app/blog/save-recipes-from-tiktok-instagram/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://inspirado.app/blog/tiktok-to-step-by-step-instructions/</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://inspirado.app/blog/materials-list-from-diy-video/</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://inspirado.app/blog/organize-saved-instagram-tutorials/</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
